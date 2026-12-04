@@ -1,11 +1,84 @@
-<html>
+<!DOCTYPE html>
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <title>小马老师的主页</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小马老师 | 个人主页</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f5f6f8;
+      color: #333;
+      line-height: 1.8;
+    }
+    .card {
+      max-width: 640px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 50px 40px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    }
+    .avatar {
+      width: 88px; height: 88px;
+      border-radius: 50%;
+      background: #4a7dff;
+      color: #fff;
+      font-size: 36px;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 20px;
+    }
+    h1 { text-align: center; font-size: 28px; }
+    .tagline { text-align: center; color: #888; margin: 6px 0 30px; font-size: 15px; }
+    h2 {
+      font-size: 17px;
+      border-left: 4px solid #4a7dff;
+      padding-left: 10px;
+      margin: 30px 0 12px;
+    }
+    p.about { color: #555; font-size: 15px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag {
+      background: #eef3ff; color: #4a7dff;
+      padding: 6px 16px; border-radius: 999px;
+      font-size: 14px;
+    }
+    .contact {
+      text-align: center; margin-top: 40px;
+      color: #999; font-size: 14px;
+    }
+  </style>
 </head>
 <body>
-  <h1>你好，我是小马老师 👋</h1>
-  <p>这是我的第一个网站。</p>
-  <p>它现在住在腾讯云上。</p>
+  <div class="card">
+    <div class="avatar">马</div>
+    <h1>小马老师</h1>
+    <div class="tagline">一个刚把自己的网站挂上网的人</div>
+
+    <h2>关于我</h2>
+    <p class="about">
+      你好！我是小马老师。这是我亲手搭建的第一个网站——从写代码到上线，
+      全过程都是我自己搞定的（好吧，有一点点场外指导 😄）。
+      这个页面会一直更新，记录我学到的新东西。
+    </p>
+
+    <h2>兴趣爱好</h2>
+    <div class="tags">
+      <span class="tag">打游戏</span>
+      <span class="tag">折腾电脑</span>
+      <span class="tag">学新东西</span>
+      <span class="tag">……</span>
+    </div>
+
+    <h2>我的技能</h2>
+    <div class="tags">
+      <span class="tag">搭网站 ✓</span>
+      <span class="tag">修 Bug ✓</span>
+      <span class="tag">跟文件搏斗 ✓✓✓</span>
+    </div>
+
+    <div class="contact">📮 想聊天？把这个网址发给你就是想跟你说话</div>
+  </div>
 </body>
 </html>
